@@ -7191,7 +7191,7 @@ function ouvrirFormulaire(resultat){
      on n'ajoute pas une colonne pour une variante. */
   $("#cadre").src = "https://tally.so/embed/" + TALLY +
     "?hideTitle=1&transparentBackground=1" +
-    "&jeu=domino" +
+    "&jeu=" + (resultat === "inscription" ? "inscription" : "domino") +
     "&mode=" + encodeURIComponent($("#variante").value) +
     "&niveau=" + encodeURIComponent((partie && partie.niveaux ? partie.niveaux.slice(1).join("-") : "melange")) +
     "&parties=" + etat.parties +
